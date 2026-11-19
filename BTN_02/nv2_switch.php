@@ -12,19 +12,12 @@
         case 1:
             echo "Chờ xác nhận";
             break;
-<<<<<<< Updated upstream
         case 2: 
             echo "Đã giao hàng";
             break;
+        case 3:
             default:
             echo "Trạng thái không hợp lệ";
-=======
-            case 2: 
-                echo "Đã giao hàng";
-                break;
-                default:
-                echo "Trạng thái không hợp lệ";
->>>>>>> Stashed changes
     }
     ?>
 </body>

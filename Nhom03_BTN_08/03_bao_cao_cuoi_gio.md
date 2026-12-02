@@ -43,4 +43,4 @@ Nhóm đã hoàn thiện và chạy kiểm thử thành công phiên bản đầ
 ## 3. Đề xuất hoặc yêu cầu (nếu có)
 
 - **Về kỹ thuật dự án:** Ở giai đoạn tiếp theo, nhóm dự kiến bổ sung đăng nhập bảo vệ trang `/admin/`, tách `header.php`/`footer.php` dùng `include` và cân nhắc tách tồn kho riêng cho từng biến thể Size/Màu.
-- **Yêu cầu góp ý từ giảng viên:** Nhờ thầy/cô góp ý thêm về cấu trúc thư mục (`pages/`, `includes/`, `admin/`, `config/`) và cách quản lý giỏ hàng theo biến thể Size/Màu của nhóm đã hợp lý cho môn học chưa.
+- **Yêu cầu góp ý từ giảng viên:** Nhờ thầy góp ý thêm về cấu trúc thư mục (`pages/`, `includes/`, `admin/`, `config/`) và cách quản lý giỏ hàng theo biến thể Size/Màu của nhóm đã hợp lý cho môn học chưa.

@@ -129,10 +129,8 @@ Tệp CSV phải là UTF-8. Tệp xuất có BOM để Excel đọc đúng tiế
 
 ## Tài liệu khác
 
-- `CHECKLIST_MAP.md` — đối chiếu checklist môn học với tệp và dòng mã.
 - `TESTING.md` — bảng kiểm thử 72 mục và nhật ký kiểm thử.
 - `PROGRESS.md` — nhật ký tiến độ và kế hoạch hoàn thiện.
 - `docs/ERD.md`, `docs/UML.md` — sơ đồ CSDL và UML của hệ thống.
 - `PHAN_CONG.md` — phân công công việc của nhóm.
 - `DONG_GOP.md` — đóng góp của từng thành viên.
-- `PHP_MySQL_Code_Checklist.md` — checklist kiểm tra của môn học.

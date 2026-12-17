@@ -100,11 +100,6 @@ require __DIR__ . '/includes/head.php';
           <span class="font-body text-label-lg">Đăng nhập</span>
         </button>
 
-        <div class="flex justify-center pt-gutter-xs">
-          <span class="font-body text-label-md text-on-surface-variant">
-            Tài khoản mẫu: <code class="font-mono text-on-surface">0909999999</code> / <code class="font-mono text-on-surface">password123</code>
-          </span>
-        </div>
 
         <div class="flex items-center gap-gutter-md py-gutter-xs">
           <div class="flex-1 h-px bg-outline-variant"></div>
